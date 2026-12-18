@@ -1,14 +1,174 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b0d10" />
-    <meta name="description" content="Andrea Lecini — HideOnShroud. Indie game developer and technical artist." />
-    <title>HideOnShroud — Andrea Lecini</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Andrea Lecini — Game Developer and Technical Artist.">
+  <title>Andrea Lecini | Game Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html" aria-label="Andrea Lecini home">ANDREA LECINI</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="hero-content">
+        <p class="eyebrow">GAME DESIGNER | GAME DEVELOPER</p>
+        <h1>BUILDING WORLDS.<br>CREATING<br><span>EXPERIENCES.</span></h1>
+        <p class="hero-intro">
+          Game Developer &amp; Technical Artist crafting gameplay, 3D
+          animation, and interactive worlds.
+        </p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#projects">EXPLORE MY WORK <span>↗</span></a>
+          <a class="button-quiet" href="#contact">GET IN TOUCH <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <p><strong>ANDREA LECINI</strong><br>aka HideOnShroud</p>
+        <p>WORLDS START WITH AN IDEA.</p>
+      </div>
+    </section>
+
+    <section class="section selected-section" id="projects">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">01 / SELECTED WORK</p>
+          <h2>Concepts in Motion</h2>
+        </div>
+        <span class="section-note">PROJECT SHOWCASE</span>
+      </div>
+
+      <div class="featured-project">
+        <article class="project-card featured-card">
+          <div class="art-wrap">
+            <div class="project-art"><img src="images/cold-trail.png" alt="Cold Trail project artwork"></div>
+            <span class="art-tag">IN-ENGINE FOOTAGE</span>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Cold Trail</h3><span class="project-date">07/2026</span></div>
+            <p class="project-description">A real-time environment built to see how far photorealism can be pushed while staying fully interactive.</p>
+            <div class="project-bottom">
+              <p class="tools"><span>TECHNOLOGIES:</span> Unreal Engine 5 · Nanite · Lumen · Blender · Gaussian Splatting · MetaHuman</p>
+              <a href="#contact" class="text-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="art-wrap">
+            <div class="project-art"><img src="images/core-protocol.png" alt="Core Protocol project artwork"></div>
+            <span class="art-tag">GAMEPLAY FOOTAGE</span>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Core Protocol</h3><span class="project-date">09/2025</span></div>
+            <p class="project-description">2D platformer where you play as a small robot exploring different planets with changing mechanics.</p>
+            <div class="project-bottom">
+              <p class="tools"><span>TECHNOLOGIES:</span> Unity · Aseprite · Tilemap</p>
+              <a href="#contact" class="text-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="art-wrap">
+            <div class="project-art"><img src="images/pumpkin.png" alt="Pumpkin project artwork"></div>
+            <span class="art-tag">RENDERED FOOTAGE</span>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Pumpkin</h3><span class="project-date">02/2026</span></div>
+            <p class="project-description">A short interactive film narrating themes of resilience, loss and rebirth through the perspective of an animated pumpkin.</p>
+            <div class="project-bottom">
+              <p class="tools"><span>TECHNOLOGIES:</span> Unity · Blender · After Effects</p>
+              <a href="#contact" class="text-link">View Project <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="projects-intro"><a class="text-link" href="projects.html">VIEW ALL PROJECTS ↗</a></p>
+    </section>
+
+    <section class="section research-section">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">02 / SOME RESEARCH</p>
+          <h2>Research &amp; Development</h2>
+        </div>
+        <span class="section-note">RESEARCH SHOWCASE</span>
+      </div>
+      <div class="research-grid">
+        <article class="project-card">
+          <div class="art-wrap">
+            <div class="project-art"><img src="images/belief-state.png" alt="Belief State research artwork"></div>
+            <span class="art-tag">PROJECT / RESEARCH</span>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Belief State</h3><span class="project-date">10/2026</span></div>
+            <p class="project-description">Master's thesis on LLM-driven NPC's implementing Skyrim Mantella with a structured memory for improved persistency and coherence, this improved believability by 28%.</p>
+            <div class="project-bottom"><p class="tools"><span>TECHNOLOGIES:</span> Creation Kit · LLMs · LangGraph · Python · Graph databases</p></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="art-wrap">
+            <div class="project-art"><img src="images/beyond-visuals.png" alt="Beyond the Visuals research artwork"></div>
+            <span class="art-tag">PROJECT / RESEARCH</span>
+          </div>
+          <div class="project-copy">
+            <div class="project-heading"><h3>Beyond the Visuals</h3><span class="project-date">06/2025</span></div>
+            <p class="project-description">Research on game sound design—Sound FX pipelines, soundscapes, and sonic coherence. Tested on Venci Adventure, boosting player scores by 20%+ with audio feedback.</p>
+            <div class="project-bottom"><p class="tools"><span>TECHNOLOGIES:</span> Unity · FMOD · Audacity</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <p class="eyebrow">03 / BEHIND THE WORLDS</p>
+      <div class="about-intro">
+        <div>
+          <h2>A player's curiosity.<br>A developer's mindset.</h2>
+          <p class="signature">ANDREA LECINI / HIDEONSHROUD</p>
+        </div>
+        <div class="about-copy">
+          <p>I'm Andrea, a Media Engineering graduate and game developer building interactive worlds across gameplay, code, and 3D animation.</p>
+          <p>I explore the space between design, gameplay, technology and interactive worlds — turning curiosity into experiences that invite people to play.</p>
+        </div>
+      </div>
+      <div class="skills">
+        <p class="skills-label">SKILLS &amp; TOOLS</p>
+        <div class="skill-list">
+          <span>Unity</span><span>Unreal Engine</span><span>C#</span><span>Blender</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section contact-inner">
+        <p class="eyebrow">04 / NEXT CHAPTER</p>
+        <h2>LET'S CREATE<br>SOMETHING GREAT.</h2>
+        <p class="contact-subtitle">Have a world in mind? Let's start a conversation.</p>
+        <div class="contact-links">
+          <a href="mailto:andrea.lecini02@gmail.com"><strong>Email</strong><span>andrea.lecini02@gmail.com</span></a>
+          <a href="https://github.com/AndreaLecini" target="_blank" rel="noreferrer"><strong>GitHub</strong><span>github.com/AndreaLecini</span></a>
+          <a href="https://linkedin.com/in/andrealecini" target="_blank" rel="noreferrer"><strong>LinkedIn</strong><span>linkedin.com/in/andrealecini</span></a>
+          <a href="https://hideoshroud.itch.io/" target="_blank" rel="noreferrer"><strong>itch.io</strong><span>hideoshroud.itch.io</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© ANDREA LECINI · HIDEONSHROUD</footer>
+</body>
 </html>
