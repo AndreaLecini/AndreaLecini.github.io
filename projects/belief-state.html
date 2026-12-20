@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Core Protocol — a 2D platformer with unique mechanics and environmental storytelling.">
+  <title>Core Protocol | Andrea Lecini</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+  <header class="navbar">
+    <a class="brand" href="../index.html" aria-label="Andrea Lecini home">ANDREA LECINI</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-detail-hero">
+      <div class="project-detail-hero-backdrop-belief-state" aria-hidden="true"></div>
+      <div class="project-detail-hero-content">
+        <h1>Belief <span style="color: var(--accent)">State.</span></h1>
+        <p class="project-detail-lead">
+          Master's thesis on LLM-driven NPC's implementing Skyrim Mantella with a structured memory for improved 
+          persistency and coherence, this improved believability by 28%.
+        </p>
+        <div class="project-detail-stack" aria-label="Technology stack">
+          <span>CREATION KIT</span>
+          <span>LLMS</span>
+          <span>LANGGRAPH</span>
+          <span>PYTHON</span>
+        </div>
+      </div>
+      <div class="project-detail-hero-meta">
+        <p><strong>PROJECT</strong><br>Belief State</p>
+        <p><strong>DATE</strong><br>10/2026</p>
+        <p><strong>TYPE</strong><br>Research & Development</p>
+      </div>
+    </section>
+
+    <section class="project-overview">
+      <div class="section project-overview-grid">
+        <div>
+          <p class="eyebrow">THE PROJECT</p>
+          <h2>Overview</h2>
+          <p class="project-overview-copy">
+            Belief State is my Master's thesis project that explores the integration of Large Language Models (LLMs) into 
+            non-player characters (NPCs) within the Skyrim Mantella framework. The project focuses on enhancing NPC behavior through 
+            a structured memory system, it introduces an explicit, persistent registry of NPC beliefs, aimed at reducing narrative inconsistencies.
+            By leveraging LLMs, the NPCs can generate more contextually relevant responses and actions, leading to a more immersive and believable 
+            gaming experience. The implementation of this system has resulted in a significant improvement in NPC believability, quantified at a 
+            28% increase compared to traditional methods.
+          </p>
+          <p class="project-overview-copy">
+            <a href="https://github.com/AndreaLecini/BeliefState/blob/main/README_BeliefState.md" class="text-link">View full project on github<span>↗</span></a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-focus-list">
+      <div class="section">
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">The problem</p>
+            <h2>The problem addressed</h2>
+            <p>
+              Mantella manages an NPC's long-term memory through a text summary, updated and truncated whenever the conversation exceeds 
+              the context window. This management has no semantic criterion: a commitment made at the start of the conversation is just as 
+              likely to be dropped as an irrelevant exchange from the same moment. The result is that the NPC can contradict its own commitment
+              or its own attitude toward the player with no narrative justification.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <video autoplay muted loop playsinline controls>
+                <source src="../videos/belief-state-demo.mp4" type="video/mp4">
+                Your browser does not support this video.
+              </video>
+            </div>
+            <p class="project-media-caption">Belief state conversation</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">The solution</p>
+            <h2>What was implemented</h2>
+            <p>
+              This project does not replace Mantella's memory management: it complements it with a structured registry 
+              that separately preserves what must remain accurate. All new code lives under src/beliefstate/ and integrates 
+              into Mantella's existing pipeline without modifying its HTTP transport or the JSON message format between SKSE and the FastAPI server.
+              In the graph each node represents a single proposition and is connected to other nodes through directed edges that represent logical relationships.
+              The graph is updated whenever the NPC makes a new commitment or receives new information.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <img
+                src="../images/belief-state-pipeline.png"
+                alt="New components in the conversation pipeline"
+              >
+            </div>
+            <p class="project-media-caption">New conversation pipeline</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Testing</p>
+            <h2>Setup &amp; Results</h2>
+            <p>
+              The setup combined Skyrim SE, SKSE, Mod Organizer 2, and a source-built Mantella instance (Python 3.11) testing qwen2.5:3b, qwen2.5:7b, and gpt-oss:120b via Ollama 
+              locally or cloud, inside a custom Creation Kit interior cell with adapted NPCs and quests. We evaluated four replicated scenarios (base mantella vs. belief state) 
+              and simulated long-term LLM-as-Player sessions (3 NPCs, ~100 turns each). In a 30-minute counterbalanced A/B study with 20 participants facing Promise–Violation–Verification 
+              triggers, the Belief State variant was rated more believable with stronger memory, though noticeably less fluid due to higher latency.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <img
+                src="../images/belief-state-results.png"
+                alt="Test results"
+              >
+            </div>
+            <p class="project-media-caption">Test Results</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="project-detail-closing">
+      <div class="section project-detail-closing-inner">
+        <div>
+          <p class="eyebrow">EXPLORE MORE</p>
+          <h2>More worlds to build.</h2>
+          <p>Discover the other games, experiments and research projects in my portfolio.</p>
+        </div>
+        <a class="project-back-link" href="../projects.html">BACK TO PROJECTS <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© ANDREA LECINI · HIDEONSHROUD</footer>
+</body>
+</html>

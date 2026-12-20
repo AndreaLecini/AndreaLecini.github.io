@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cold Trail — a real-time environment exploring photorealism and interactivity.">
+  <title>Cold Trail | Andrea Lecini</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="project-detail-page">
+  <header class="navbar">
+    <a class="brand" href="../index.html" aria-label="Andrea Lecini home">ANDREA LECINI</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../projects.html" aria-current="page">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-detail-hero">
+      <div class="project-detail-hero-backdrop-cold-trail" aria-hidden="true"></div>
+      <div class="project-detail-hero-content">
+        <h1>Cold <span style="color: var(--accent)">Trail.</span></h1>
+        <p class="project-detail-lead">
+          A real-time environment built to see how far photorealism can be pushed
+          while staying fully interactive.
+        </p>
+        <div class="project-detail-stack" aria-label="Technology stack">
+          <span>UNREAL ENGINE 5</span>
+          <span>NANITE</span>
+          <span>LUMEN</span>
+          <span>BLENDER</span>
+          <span>GAUSSIAN SPLATTING</span>
+          <span>METAHUMAN</span>
+        </div>
+      </div>
+      <div class="project-detail-hero-meta">
+        <p><strong>PROJECT</strong><br>Cold Trail</p>
+        <p><strong>DATE</strong><br>07/2026</p>
+        <p><strong>TYPE</strong><br>Real-time environment</p>
+      </div>
+    </section>
+
+    <section class="project-overview">
+      <div class="section project-overview-grid">
+        <div>
+          <p class="eyebrow">THE PROJECT</p>
+          <h2>Overview</h2>
+          <p class="project-overview-copy">
+            Developed for the Technical Art course at Politecnico di Torino alongside Gabriele Gatto,
+            Cold Trail is a real-time environment inspired by US TV shows and movies 
+            portraying a rural landscape in the Pacific Northwest.
+            featuring a modular world-space-textured rural house, a Blueprint-driven 
+            day/night lighting system. The project
+            brings together environment art, lighting, technical art, digital humans,
+            cinematic work and real-world capture techniques in a single visual
+            direction.
+          </p>
+          <p class="project-overview-copy">
+            This page breaks down five areas that shaped the project, highlighting
+            the artistic intent, the production workflow and the technologies used.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-focus-list">
+      <div class="section">
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Environment &amp; visual direction</p>
+            <h2>Environment, Lighting &amp; Technical Art Direction</h2>
+            <p>
+              We shaped the surrounding environment using a single Landscape actor with Sculpt,
+              Smooth, and Flatten tools to enclose the horizon around the house. To create dense, 
+              deep forests efficiently, we used a custom node-based PCG workflow to procedurally scatter 
+              trees across the distant slopes, while hand-painting the foreground undergrowth—including 
+              various flowers and grass tufts—using the Foliage tool with randomized scale and rotation 
+              for a natural, non-repetitive look. Finally, we projected custom Decal materials onto surfaces 
+              via Decal Actors for targeted grime and storytelling, seamlessly blending modular architectural 
+              assets and furnishings from different packs into a cohesive environment.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <video autoplay muted loop playsinline controls>
+                <source src="../videos/cold-trail-cinematic.mp4" type="video/mp4">
+                Your browser does not support this video.
+              </video>
+            </div>
+            <p class="project-media-caption">Environment and technical art breakdown.</p>
+          </div>
+
+          <div class="project-focus-copy">
+            <p>
+              To bring the environment to life, we implemented a dynamic day-night cycle driven by a Blueprint 
+              that rotates the Directional Light every frame. For real-time global illumination, we relied on Lumen 
+              to dynamically handle indirect lighting, while reflections were enhanced using Lumen in Hardware Ray Tracing 
+              mode to capture accurate results across both interior and exterior surfaces. Finally, we used a Post Process 
+              Volume to carefully balance exposure, preventing the forest viewed through the windows from blowing out 
+              while preserving shadow detail inside the house.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <img
+                src="../images/cold-trail-environment.png"
+                alt="Cold Trail environment"
+              >
+            </div>
+            <p class="project-media-caption">Lighting breakdown.</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Digital humans</p>
+            <h2>MetaHumans &amp; Animation</h2>
+            <p>
+              Both characters originated from MetaHuman Creator presets, but we customized them using two complementary approaches: 
+              the first was sculpted manually with sliders to artistically match reference images, while the second was captured 
+              via Live Link Face from a real photo of myself for true-to-life facial fidelity. For movement, we created a custom body 
+              animation by filming a short video of a real-life motion and converting it into an FBX file using the AI-based software Cartwheel. 
+              We then imported the FBX into Unreal Engine and retargeted it onto the MetaHuman making it ready to be integrated and managed directly in Sequencer.
+              For facial animation, we used the Live Link Face app to record my own expressions and retarget them onto the MetaHuman, capturing subtle nuances and emotions.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <img
+                src="../images/cold-trail-metahuman.png"
+                alt="Cold Trail MetaHuman"
+              >
+            </div>
+            <p class="project-media-caption">Character presentation and animation showcase.</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Visual storytelling</p>
+            <h2>Cinematics</h2>
+            <p>
+              Framed by a tense dialogue between a corrupt detective and his accomplice, the ~45-second scene draws on The Conjuring 
+              for suspenseful slow push-ins, Goodfellas for fluid tracking movement, and The Social Network for crisp shot/reverse-shot 
+              and over-the-shoulder coverage. It moves from an exterior establishing shot and blood-and-bags insert into tight interior 
+              exchanges—close-ups, alternating over-the-shoulder mediums, a curved-dolly master shot, a window medium shot, and a sink 
+              insert—to sustain dramatic pacing and spatial clarity.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <video autoplay muted loop playsinline controls>
+                <source src="../videos/cold-trail-film.mp4" type="video/mp4">
+                Your browser does not support this video.
+              </video>
+            </div>
+            <p class="project-media-caption">Cinematic footage and selected frames.</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Real-world capture</p>
+            <h2>Gaussian Splatting &amp; Photogrammetry</h2>
+            <p>
+              In this phase, we tested real-world environment capture using photogrammetry and Gaussian Splatting across RealityScan, LichtFeld Studio 
+              and SuperSplat, bringing the results into Unreal Engine through trial and error. An initial indoor capture of 1,490 photos produced a heavy, 
+              semi-decent mesh in RealityScan—which we decimated to roughly 1 million triangles for Unreal—while the parallel LichtFeld Studio splat turned 
+              out overly noisy and hard to clean in SuperSplat due to tight interior geometry, low light, and heavy shadows. Our final exterior capture of a 
+              fountain (~500 photos) proved far more successful: while flat surrounding walls hindered RealityScan’s photogrammetry, LichtFeld Studio delivered 
+              a clean splat that we refined in SuperSplat using a two-step cleanup, first removing distant noise in bulk with a sphere tool and then manually trimming individual splats.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <img
+                src="../images/cold-trail-scan.png"
+                alt="Cold Trail Scan"
+              >
+            </div>
+            <p class="project-media-caption">Photogrammetry and Gaussian Splatting workflow.</p>
+          </div>
+        </article>
+
+        <article class="project-focus">
+          <div class="project-focus-copy">
+            <p class="project-focus-kicker">Real-time effects</p>
+            <h2>Niagara</h2>
+            <p>
+              The first Niagara system uses GPU-simulated particles with curl noise and wind forces to drift ambient dust 
+              up to two meters off the asphalt, catching scene lighting to break up static geometry and add atmospheric depth. 
+              The second simulates a dripping sink using gravity-driven droplets spawning from the faucet with real-time collision events 
+              enabled against the basin, triggering secondary splash emitters on impact to showcase accurate dynamic particle interactions.
+            </p>
+          </div>
+          <div class="project-focus-media">
+            <div class="project-media">
+              <video autoplay muted loop playsinline controls>
+                <source src="../videos/cold-trail-niagara.mp4" type="video/mp4">
+                Your browser does not support this video.
+              </video>
+            </div>
+            <p class="project-media-caption">Niagara systems and real-time effects showcase.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="project-detail-closing">
+      <div class="section project-detail-closing-inner">
+        <div>
+          <p class="eyebrow">EXPLORE MORE</p>
+          <h2>More worlds to build.</h2>
+          <p>Discover the other games, experiments and research projects in my portfolio.</p>
+        </div>
+        <a class="project-back-link" href="../projects.html">BACK TO PROJECTS <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© ANDREA LECINI · HIDEONSHROUD</footer>
+</body>
+</html>
